@@ -1,7 +1,7 @@
-class Test2
+class Text1
 {
 public static void main(String[] args)
 {
-System.out.println("welcome");
+System.out.println("java1");
 }
 }
